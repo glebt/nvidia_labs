@@ -16,7 +16,7 @@ Lab 08 — AI Agents is particularly relevant to my work. I'm an AI Engineer at 
 
 | # | Lab | Technologies | Focus |
 |---|---|---|---|
-| 01 | CUDA | CUDA, CUDA Python, CUDA Rust | GPU computation, kernels, memory, and programming experiments |
+| 01 | [CUDA](labs/cuda) | CUDA, CUDA Python, CUDA Rust | GPU computation, kernels, memory, and programming experiments |
 | 02 | LLM Inference | TensorRT-LLM | Optimize and measure LLM inference performance |
 | 03 | Model Serving | Triton Inference Server | Deploy and serve models through inference APIs |
 | 04 | NVIDIA NIM | NVIDIA NIM | Explore deployable inference microservices |
