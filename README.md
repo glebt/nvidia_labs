@@ -6,7 +6,11 @@ NVIDIA Labs is a hands-on collection of experiments exploring NVIDIA's GPU compu
 
 The project is intended as a practical learning and portfolio repository—not a single application. Experiments will be added incrementally as environments and resources become available.
 
-**WORK IN PROGRESS !!!**
+🚧 WORK IN PROGRESS 🚧
+
+If a lab name is clickable, I've started experimenting with it and committed some code.
+
+Lab 08 — AI Agents is particularly relevant to my work. I'm an AI Engineer at a large enterprise, supporting our in-house LangSmith clusters on Azure and exploring NVIDIA NeMo Relay hands-on as I evaluate its capabilities for our AI infrastructure.
 
 ## Labs
 
